@@ -5,16 +5,16 @@
     "icon": "https://kevchia.com/images/favicon.ico",
     "slug": "kevchia-com",
     "status": "up",
-    "uptime": "92.49%",
+    "uptime": "92.50%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
     "uptimeYear": "100.00%",
     "time": 192,
-    "timeDay": 187,
-    "timeWeek": 211,
-    "timeMonth": 214,
-    "timeYear": 178,
+    "timeDay": 507,
+    "timeWeek": 254,
+    "timeMonth": 223,
+    "timeYear": 179,
     "dailyMinutesDown": {}
   }
 ]
